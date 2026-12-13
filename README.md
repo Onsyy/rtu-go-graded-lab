@@ -20,3 +20,7 @@ gofmt -w gosort.go             # format your code (needed for grade 10)
 ```
 
 Grading runs more tests than these, so follow the rules in the assignment, not just the samples.
+
+
+## Resources and AI
+- Claude (Anthropic AI) wrote the seven functions in gosort.go
